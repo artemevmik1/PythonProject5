@@ -1,4 +1,7 @@
+from src.utils import text_revers
+
+
 if __name__ == '__main__':
-    app = QApplication(sys.argv)
-    window = MainWindow()
-    window.show()
+    text_revers('Hello, World')
+
+    
